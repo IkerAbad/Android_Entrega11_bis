@@ -9,7 +9,7 @@ App Android en Kotlin (mayo de 2023, ciclo de DAM) que busca álbumes de música
 - Llamada a `https://itunes.apple.com/search?entity=album&term=...` con Retrofit y Moshi (`services/ApiServices.kt`). No necesita clave.
 - Corregí el acceso a la API: el servicio esperaba una lista directa, pero iTunes devuelve un objeto con los álbumes dentro de `results`, y el campo de la carátula tenía mal escrita una mayúscula (`artworkUrl100`).
 
-No he podido compilarla ni ejecutarla aquí: no tengo el SDK de Android en mi entorno de revisión, así que esas correcciones no las he probado.
+GitHub Actions compila la app en cada cambio. Las correcciones no están probadas en un móvil.
 
 ## Cómo probarlo
 
@@ -32,7 +32,7 @@ An Android app in Kotlin (May 2023, DAM vocational course) that searches for mus
 - A call to `https://itunes.apple.com/search?entity=album&term=...` with Retrofit and Moshi (`services/ApiServices.kt`). No key needed.
 - I fixed the API access: the service expected a bare list, but iTunes returns an object with the albums inside `results`, and the cover field had a wrongly capitalised letter (`artworkUrl100`).
 
-I could not compile or run it here: I have no Android SDK in my review environment, so those fixes are untested.
+GitHub Actions builds the app on every change. The fixes have not been tested on a phone.
 
 ## Trying it
 
